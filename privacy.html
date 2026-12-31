@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - fw-sync</title>
+<style>
+  body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; font: 1rem/1.6 system-ui, sans-serif; color: #1f2933; background: #fff; }
+  h1, h2 { line-height: 1.25; }
+  h2 { margin-top: 2rem; font-size: 1.2rem; }
+  a { color: #0b57d0; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #d9dee4; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p>Last updated: 31 December 2026</p>
+<p>This policy covers fw-sync, a command-line tool that a single team uses to download firmware files shared with it through Google Drive.</p>
+
+<h2>What the tool can access</h2>
+<p>fw-sync asks for one Google permission, read-only access to Google Drive (<code>drive.readonly</code>). This permission would allow it to read any file the signed-in account can open. In practice, the tool requests only the files whose links are listed in the team's work items.</p>
+<p>For each of those files it reads the name, size, checksum and content. It does not list or search the account's Drive, and it does not read the account's profile, email or contacts.</p>
+
+<h2>How the data is used</h2>
+<p>The data is used only to copy the linked files to the team's file storage and to check that each copy is complete.</p>
+
+<h2>What is stored</h2>
+<ul>
+  <li><strong>Downloaded files</strong> are held temporarily on the computer that runs the tool, and removed when the copy finishes or fails. The final copy stays in the team's file storage, which is hosted by a cloud storage provider, until the team deletes it.</li>
+  <li><strong>Activity records</strong> are kept on the same computer: file links, names, sizes, checksums, times and any errors. They prevent the same file from being downloaded twice.</li>
+  <li><strong>The Google sign-in token</strong> is kept in a configuration file on the same computer. The tool never receives or stores the Google password.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>Copied files are available to people who have access to the team's file storage. Data from Google Drive is not sold, used for advertising, or used to train AI models.</p>
+<p>fw-sync's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing access and data</h2>
+<p>The account owner can remove the tool's access at any time from <a href="https://myaccount.google.com/connections">Google Account connections</a>. The tool can then no longer use that sign-in to read files. Files already copied are not removed automatically. To ask for copied files or activity records to be deleted, write to the address below.</p>
+
+<h2>Changes</h2>
+<p>If the tool starts to handle data differently, this page will be updated along with the date at the top.</p>
+
+<footer>
+  <p>Contact: <a href="mailto:vsifpfw@gmail.com">vsifpfw@gmail.com</a> · <a href="index.html">About fw-sync</a></p>
+</footer>
+</body>
+</html>
